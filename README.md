@@ -103,3 +103,7 @@ ZincSight was used to screen **1,334,703 protein and domain structure representa
 If you use ZincSight or its results, please cite:
 
 > Mechtinger G, Axel G, Kolodny R, Ben-Tal N. Interpretable prediction of zinc ion location in proteins with ZincSight. *Protein Science.* 2025;34(11):e70350. https://doi.org/10.1002/pro.70350
+
+## License
+
+ZincSight is distributed under the [MIT License](LICENSE).
