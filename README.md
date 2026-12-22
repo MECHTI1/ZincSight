@@ -78,7 +78,9 @@ python ./zincsight.py -f example_input.txt
 
 ## Published benchmark (zinc-binding sites)
 
-Results reported for the original ZincSight method and comparison tools on 27 non-redundant AlphaFold2 models with 44 experimentally verified zinc-binding sites ([Mechtinger et al., *Protein Science*, 2025, Table 1](https://doi.org/10.1002/pro.70350)). Reference zinc positions were mapped from the corresponding experimental structures; predictions were evaluated at 2 Å and 5 Å distance thresholds.
+ZincSight was evaluated on 27 non-redundant AlphaFold2 models with 44 experimentally verified zinc-binding sites ([Mechtinger et al., *Protein Science*, 2025, Table 1](https://doi.org/10.1002/pro.70350)). Reference zinc positions were mapped from the corresponding experimental structures. ZincSight, Metal3D, Master of Metals and PinMyMetal were evaluated using the same AlphaFold2 models. AlphaFold 3 was evaluated separately using the corresponding protein sequences with one to four specified zinc ions.
+
+Site-detection performance was assessed using the area under the precision–recall curve (PR-AUC) at distance thresholds of 2 Å and 5 Å.
 
 | Method | PR-AUC (2 Å) | PR-AUC (5 Å) |
 |---|---:|---:|
@@ -92,7 +94,7 @@ Results reported for the original ZincSight method and comparison tools on 27 no
 | AlphaFold 3 (3 Zn) | 0.59 | 0.72 |
 | AlphaFold 3 (4 Zn) | 0.64 | 0.69 |
 
-On this dataset (mean protein length: 485 amino acids), the study reported mean runtimes of 0.87 s per structure for ZincSight with histidine rotamer sampling and 0.47 s without, using two Intel i7 CPU cores. Reported comparison-tool means were 2.56 s for Master of Metals, 17.4 s for PinMyMetal and 39.8 s for Metal3D (Section 2.7).
+On this benchmark (mean protein length of 485 residues), ZincSight required an average of **0.87 s per structure with histidine rotamer sampling** and **0.47 s without it**, using two Intel i7 CPU cores. Full runtime comparisons are reported in [Section 2.7 of the original publication](https://doi.org/10.1002/pro.70350).
 
 ## Large-scale application: N-Zinclopedia
 
